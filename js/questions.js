@@ -15,66 +15,60 @@ export const TOTAL_EXAM_SECONDS = 15 * 60; // 15 minutes
 const GK_PASSAGES = [
   /* ------------------------------ PASSAGE 1 ------------------------------ */
   {
-    title: 'Transgender Persons (Protection of Rights) Amendment Act, 2026',
+    title: 'End-of-Life Care Jurisprudence',
     paras: [
-      'The passage of legislation amending India’s legal framework for transgender persons has renewed debate over equality, personal autonomy and the State’s responsibility to protect marginalised communities. The changes have attracted attention because they seek to modify the framework through which legal recognition and certain statutory protections are provided. The Union government has defended the amendments as necessary to clarify eligibility, strengthen administrative verification and address concerns relating to exploitation and coercion. However, civil society organisations and legal experts have raised questions about their implications for individual autonomy, privacy and access to welfare benefits. Particular attention has been drawn to the relationship between administrative certification and the constitutional recognition of individual identity.',
-      'The controversy also reflects broader questions about the role of the judiciary in protecting fundamental rights and Parliament’s authority to establish statutory procedures. India’s legal approach to gender identity has developed through judicial pronouncements, legislative interventions and institutional welfare measures. Each has contributed to the evolving relationship between constitutional guarantees and the practical recognition of marginalised communities.',
-      'The recent amendments have consequently revived discussions about whether formal legal recognition should depend primarily on personal identification or administrative assessment. Their implementation will be closely examined in light of constitutional principles concerning equality, dignity, non-discrimination and personal liberty.'
+      'The Supreme Court’s recent intervention in cases involving prolonged incapacitation has intensified constitutional debates on medical autonomy, with the Bench directing premier medical institutions to formulate palliative care protocols while invoking fundamental rights protections established in the 2018 Common Cause judgment. The Court emphasized that withdrawal of life support must preserve patient dignity through robust pain management, urging legislative action to prevent socio-economic biases from influencing end-of-life decisions. This judicial trajectory aligns with global precedents where jurisdictions like the Termination of Life on Request and Assisted Suicide Act in 2002—and Belgium have formalized regulatory frameworks for physician-assisted dying, while Switzerland permits assisted suicide without active euthanasia authorization.',
+      'The Union Ministry’s draft guidelines on withdrawal of life support in terminally ill patients, currently under stakeholder consultation, attempt to operationalize these constitutional principles through procedural safeguards including mandatory medical board assessments and living will registries. Critics argue that absent comprehensive legislation, patients remain vulnerable to arbitrary determinations, while proponents contend that the evolving jurisprudence recognizes the intrinsic connection between dignity and autonomy under the right to life protections. The Court’s insistence on institutionalized palliative care rather than ad-hoc determinations reflects broader anxieties about medical ethics in resource-constrained environments, where familial and financial pressures may compromise patient welfare.'
     ],
     qs: [
       {
-        q: 'The Transgender Persons (Protection of Rights) Amendment Act, 2026, amended which of the following principal legislations?',
+        q: 'The Supreme Court directed which institution to admit Harish Rana to its palliative care department and formulate an end-of-life care plan?',
         o: [
-          'Transgender Persons (Protection of Rights) Act, 2018',
-          'Transgender Persons (Protection of Rights) Act, 2019',
-          'Transgender Persons (Protection of Rights) Act, 2020',
-          'Transgender Persons (Protection of Rights) Act, 2021'
+          'Post Graduate Institute of Medical Education and Research (PGIMER), Chandigarh',
+          'All India Institute of Medical Sciences (AIIMS), Delhi',
+          'Safdarjung Hospital, Delhi',
+          'Christian Medical College, Vellore'
         ],
         a: 1
       },
       {
-        q: 'Under the Transgender Persons (Protection of Rights) Amendment Act, 2026, which authority issues a transgender identity certificate after examining the recommendation of a designated medical board?',
+        q: 'The Draft Guidelines for Withdrawal of Life Support were released by which ministry?',
         o: [
-          'State Social Welfare Secretary',
-          'Chief Medical Officer',
-          'District Magistrate',
-          'National Human Rights Commission'
+          'Ministry of Law and Justice',
+          'Union Health Ministry',
+          'Ministry of Social Justice',
+          'Ministry of Home Affairs'
         ],
-        a: 2
+        a: 1
       },
       {
-        q: 'Which of the following Articles of the Indian Constitution guarantees equality before the law and equal protection of the laws, principles relevant to transgender persons’ constitutional rights?',
-        o: ['Article 14', 'Article 15', 'Article 16', 'Article 19'],
+        q: 'The Supreme Court urged the Union Government to enact which of the following?',
+        o: [
+          'A law on passive euthanasia and end-of-life care',
+          'A law banning all forms of euthanasia',
+          'A law on active euthanasia only',
+          'A law on organ donation'
+        ],
         a: 0
       },
       {
-        q: 'Who serves as the ex-officio Chairperson of the statutory National Council for Transgender Persons (NCTP)?',
+        q: 'Which Article of the Constitution was invoked to recognise the right to die with dignity?',
+        o: ['Article 14', 'Article 19', 'Article 21', 'Article 25'],
+        a: 2
+      },
+      {
+        q: 'Harish Rana was suffering from which medical condition for over 13 years?',
         o: [
-          'Secretary, Department of Health and Family Welfare',
-          'Union Minister for Social Justice and Empowerment',
-          'Chairperson of the National Human Rights Commission',
-          'Cabinet Secretary to the Government of India'
+          'Brain death',
+          'Permanent Vegetative State',
+          'Coma',
+          'Locked-in syndrome'
         ],
         a: 1
       },
       {
-        q: 'In Navtej Singh Johar v. Union of India (2018), the Supreme Court struck down Section 377 of the Indian Penal Code to the extent of consensual adult acts, primarily substituting which doctrine in place of popular morality?',
-        o: [
-          'Doctrine of Severability',
-          'Doctrine of Territorial Nexus',
-          'Doctrine of Pith and Substance',
-          'Doctrine of Constitutional Morality'
-        ],
-        a: 3
-      },
-      {
-        q: 'Which of the following correctly describes the principal change introduced by the Transgender Persons (Protection of Rights) Amendment Act, 2026, regarding the legal definition of a transgender person?',
-        o: [
-          'It expands recognition to all persons identifying outside traditional male and female categories, without further conditions.',
-          'It retains the earlier definition while introducing a uniform age requirement for obtaining transgender identity certificates.',
-          'It replaces the earlier broad definition with specified categories and excludes self-perceived gender identities from that definition.',
-          'It removes distinctions between gender identity and sexual orientation by treating them as equivalent legal categories.'
-        ],
+        q: 'Which of the following countries was the first in the world to legalize euthanasia?',
+        o: ['Belgium', 'Switzerland', 'Netherlands', 'Luxembourg'],
         a: 2
       }
     ]
@@ -82,239 +76,247 @@ const GK_PASSAGES = [
 
   /* ------------------------------ PASSAGE 2 ------------------------------ */
   {
-    title: 'Pax Silica',
+    title: 'Removal of CEC',
     paras: [
-      'The growing strategic importance of artificial intelligence and semiconductor technologies has prompted major economies to reconsider their dependence on concentrated global supply chains. Against this backdrop, a US-led initiative known as Pax Silica has emerged as an important platform for cooperation among countries seeking to strengthen economic security and technological resilience. The initiative reflects the increasing convergence of trade policy, industrial development and national security in an era of intensifying technological competition.',
-      'The initiative seeks to promote cooperation among trusted partners across interconnected industries, including the extraction and processing of strategic resources, advanced manufacturing, digital infrastructure and emerging technologies. Its emphasis extends beyond individual products to the broader industrial ecosystem required to sustain innovation and technological competitiveness.',
-      'For India, participation represents an opportunity to deepen international partnerships while expanding domestic capabilities in high-technology manufacturing. The initiative has attracted attention in the context of India’s efforts to strengthen its semiconductor industry, diversify imports of critical industrial inputs and attract investment into advanced technological sectors.',
-      'The expanding coalition also raises broader questions about the future of economic globalisation. While advocates regard trusted supply-chain partnerships as a means of reducing strategic vulnerabilities, concerns remain that competing technology ecosystems could increase economic fragmentation and complicate cooperation between major powers.'
+      'Constitutional provisions safeguarding the independence of electoral oversight bodies have drawn renewed parliamentary attention, with opposition mobilization seeking to initiate formal removal proceedings against current officeholders through mechanisms requiring rigorous evidentiary standards equivalent to those applied to judicial removals. Article 324’s framework ensures that electoral commissioners can only be displaced through address-based proceedings in either legislative chamber, with threshold requirements of fifty members in the upper house or one hundred in the lower house, thereby insulating the institution from executive caprice. This procedural architecture mirrors the removal mechanisms for superior court judges under Article 124, reflecting the constitutional vision of electoral integrity as foundational to democratic legitimacy.',
+      'Historical precedents reveal sporadic attempts to initiate such proceedings, though none have culminated in successful removal, underscoring the high evidentiary burden of proving misbehavior or incapacity. The current controversy involves allegations of electoral management irregularities in subnational jurisdictions, with opposition parties gathering signatures to formalize impeachment-style motions. Constitutional scholars emphasize that such procedural safeguards, while protecting institutional autonomy, also risk creating accountability gaps when commissioners face credible allegations of partisan bias. The debate illuminates persistent tensions between independence and accountability in electoral governance, with proposals for reform ranging from fixed tenure modifications to enhanced transparency in decision-making processes.'
     ],
     qs: [
       {
-        q: 'India formally joined the Pax Silica initiative in February 2026 on the sidelines of which of the following international events?',
+        q: 'Which of the following is the correct ground for the removal of the Chief Election Commissioner?',
         o: [
-          'Global Partnership on Artificial Intelligence Summit',
-          'India AI Impact Summit',
-          'World Economic Forum Annual Meeting',
-          'Global Technology Governance Summit'
+          'Difference of opinion with the government',
+          'Proved misbehaviour or incapacity',
+          'Completing five years in office',
+          'Political party affiliation'
         ],
         a: 1
       },
       {
-        q: 'In the context of Pax Silica, consider the following pairs of countries and their major roles in the global semiconductor value chain:\n1. Taiwan — Advanced semiconductor fabrication\n2. Netherlands — Semiconductor lithography equipment\n3. Japan — Semiconductor materials and manufacturing equipment\n4. South Korea — Advanced memory-chip manufacturing\nWhich of the following code is correct?',
-        o: ['1, 2 and 3 only', '1, 3 and 4 only', '2, 3 and 4 only', '1, 2, 3 and 4'],
-        a: 3
-      },
-      {
-        q: 'Which nation currently commands an overwhelming upstream chokepoint in the semiconductor supply chain by controlling nearly 70% of global rare earth extraction and approximately 90% of rare earth refining?',
+        q: 'The motion for removal of the CEC can be introduced in:',
         o: [
-          'United States',
-          'Australia',
-          'People’s Republic of China',
-          'Russian Federation'
+          'Only Lok Sabha',
+          'Only Rajya Sabha',
+          'Either House of Parliament',
+          'Only in a joint sitting'
         ],
         a: 2
       },
       {
-        q: 'Which dedicated nodal agency was launched by the Government of India under the Ministry of Electronics and Information Technology (MeitY) to spearhead the ₹76,000-crore semiconductor incentive program?',
+        q: 'Under the Constitution, the Chief Election Commissioner can be removed only in the same manner and on the same grounds as which constitutional authority?',
         o: [
-          'National Semiconductor Taskforce (NST)',
-          'India Semiconductor Mission (ISM)',
-          'Bharat Chip Development Corporation (BCDC)',
-          'Digital India Microelectronics Authority (DIMA)'
+          'The Comptroller and Auditor General',
+          'A judge of the Supreme Court',
+          'The Attorney General of India',
+          'The Chairman of the UPSC'
         ],
         a: 1
       },
       {
-        q: 'Which of the following international organisations became a signatory to the Pax Silica Declaration during the second summit in June 2026?',
+        q: 'The Opposition parties are gathering signatures from Members of Parliament to initiate the formal removal motion. This motion is commonly referred to as:',
         o: [
-          'European Union',
-          'Association of Southeast Asian Nations',
-          'African Union',
-          'Gulf Cooperation Council'
+          'No-confidence motion',
+          'Adjournment motion',
+          'Removal motion',
+          'Privilege motion'
         ],
-        a: 0
+        a: 2
+      },
+      {
+        q: 'Who is the present Chief Election Commissioner of India?',
+        o: ['Rajiv Kumar', 'Gyanesh Kumar', 'Sunil Arora', 'Om Prakash Rawat'],
+        a: 1
       }
     ]
   },
 
   /* ------------------------------ PASSAGE 3 ------------------------------ */
   {
-    title: 'UAPA',
+    title: 'Artificial Intelligence and Linguistic Sovereignty',
     paras: [
-      'India’s legal framework for addressing terrorism and activities threatening national sovereignty has evolved considerably through successive legislative amendments and judicial interpretations. At the centre of this framework is the Unlawful Activities (Prevention) Act (UAPA), which seeks to protect the country’s sovereignty, integrity and security while establishing special procedures for investigating and prosecuting specified offences.',
-      'Over the decades, Parliament has expanded the legislation’s scope to address changing security challenges, including organised terrorist networks, financing mechanisms and threats extending beyond national boundaries. These changes have strengthened the powers of investigative agencies and enabled the government to take preventive measures against individuals and organisations suspected of involvement in terrorism.',
-      'However, the legislation has also generated significant constitutional debate. Critics have expressed concerns about prolonged pre-trial detention, stringent bail restrictions and the possible implications of broad security-related provisions for civil liberties. Supporters maintain that special legal mechanisms are necessary to respond effectively to complex terrorist activities.',
-      'The judiciary has played an important role in interpreting the legislation, particularly concerning the relationship between statutory restrictions and constitutional protections. Recent judicial decisions have examined the standards applicable to bail, procedural fairness and the right to a speedy trial.',
-      'The continuing debate reflects the challenge of reconciling national security requirements with the principles of personal liberty, due process and the rule of law in a constitutional democracy.'
+      'The confluence of technological nationalism and linguistic preservation has manifested through high-profile deliberations at the national capital’s premier convention complex, where global stakeholders converged to examine artificial intelligence applications spanning citizen welfare, environmental sustainability, and economic advancement. The gathering emphasized indigenous language technologies, including platforms documenting oral traditions of tribal communities whose dialects face extinction pressures from dominant regional languages, and real-time translation systems bridging vernacular communication barriers. These initiatives align with broader digital governance frameworks seeking to democratize access to emerging technologies while preserving cultural heritage.',
+      'The computational infrastructure supporting these applications—drawing conceptual foundations from the 1956 Dartmouth Conference that formalized artificial intelligence as a disciplinary field—enables speech-to-text conversion across diverse linguistic registers, from endangered tribal tongues to major regional languages. Critical perspectives highlight the digital divide risks, noting that marginalized communities may lack infrastructure access despite technological availability, while proponents contend that AI-enabled preservation can reverse linguistic attrition through corpus building and digital archiving. The intersection of language technology with healthcare and environmental applications—ranging from AI-assisted diagnostics to climate modeling—demonstrates the integrative vision of inclusive innovation, though implementation challenges regarding data privacy, algorithmic bias, and digital literacy remain unresolved.'
     ],
     qs: [
       {
-        q: 'Which Constitutional Amendment Act added "reasonable restrictions" to the freedom of speech and expression [Article 19(2)] on the grounds of the "sovereignty and integrity of India," leading to the enactment of the UAPA in 1967?',
+        q: 'The India-AI Impact Summit 2026 was held in which city?',
+        o: ['Mumbai', 'Bengaluru', 'New Delhi', 'Hyderabad'],
+        a: 2
+      },
+      {
+        q: 'Which of the following is not one of the Seven Pillars of the IndiaAI Mission?',
         o: [
-          'First Constitutional Amendment Act, 1951',
-          'Sixteenth Constitutional Amendment Act, 1963',
-          'Forty-Second Constitutional Amendment Act, 1976',
-          'Forty-Fourth Constitutional Amendment Act, 1978'
+          'IndiaAI Compute',
+          'IndiaAI Startup Financing',
+          'IndiaAI Defence Technology',
+          'Safe and Trusted AI'
+        ],
+        a: 2
+      },
+      {
+        q: 'Adi Vaani platform is primarily associated with the preservation of:',
+        o: [
+          'Classical dance forms',
+          'Tribal and endangered languages',
+          'Ancient monuments',
+          'Folk music only'
         ],
         a: 1
       },
       {
-        q: 'Which specialized federal agency serves as the primary central investigative body empowered to investigate scheduled terror offenses under the UAPA across India without state consent?',
+        q: 'BHASHINI stands for which of the following?',
         o: [
-          'Central Bureau of Investigation (CBI)',
-          'Intelligence Bureau (IB)',
-          'National Investigation Agency (NIA)',
-          'Enforcement Directorate (ED)'
+          'Bharat Hindi Sangam Interface for National Integration',
+          'Bhasha Interface for India',
+          'Bharatiya Heritage and Sanskriti Institute of National Importance',
+          'Bhasha Samvad Interface for National Inclusion'
+        ],
+        a: 1
+      },
+      {
+        q: 'Gondi language is spoken by the Gond tribal community primarily found in which Indian state?',
+        o: [
+          'Punjab and Haryana',
+          'Tamil Nadu and Kerala',
+          'Madhya Pradesh and Chhattisgarh',
+          'Assam and Arunachal Pradesh'
         ],
         a: 2
       },
       {
-        q: 'Which organisation was added to the First Schedule of the UAPA as a terrorist organisation in September 2026?',
-        o: [
-          'Shahzad Bhatti Network',
-          'United Liberation Front of Assam',
-          'National Socialist Council of Nagaland',
-          'Indian Mujahideen'
-        ],
-        a: 0
-      },
-      {
-        q: 'Under the UAPA, a "terrorist act" is principally defined in:',
-        o: ['Section 10', 'Section 13', 'Section 15', 'Section 35'],
-        a: 2
-      },
-      {
-        q: 'The Unlawful Activities (Prevention) Act was originally enacted in:',
-        o: ['1950', '1962', '1967', '1971'],
-        a: 2
+        q: 'Who is known as the "Father of Artificial Intelligence"?',
+        o: ['Alan Turing', 'John McCarthy', 'Geoffrey Hinton', 'Elon Musk'],
+        a: 1
       }
     ]
   },
 
   /* ------------------------------ PASSAGE 4 ------------------------------ */
   {
-    title: 'Commonwealth Games',
+    title: 'Digital Governance',
     paras: [
-      'Large multi-sport competitions are often presented as celebrations of athletic excellence and international friendship. Their significance, however, extends beyond medals and ceremonies. Such events raise questions about public expenditure, urban development, environmental responsibility and the long-term use of sporting infrastructure. A successful competition must therefore be evaluated not merely by what happens during its opening and closing ceremonies, but also by what remains after the spectators and athletes have departed.',
-      'Recent experience has encouraged organisers to reconsider the assumption that every new edition must be larger and more expensive than the previous one. Existing stadiums, compact competition zones and a restricted sporting programme may reduce financial exposure and simplify administration. At the same time, reducing the number of events can affect participating teams differently because countries traditionally build expertise in different disciplines. A smaller programme may therefore alter the competitive balance even when the standard of performance remains high.',
-      'The integration of para-athletes into the principal competition programme is another important feature of contemporary multi-sport events. It can provide greater visibility to para-sport and promote the idea that accessibility should form part of ordinary institutional planning rather than operate as a separate concern. Nevertheless, genuine inclusion requires more than adding medal events: transport, accommodation, broadcasting and venue design must also be accessible.',
-      'Hosting rights also carry diplomatic and cultural value. A host can use sport to present its traditions to an international audience, strengthen tourism and encourage wider participation in physical activity. These benefits are not automatic. They depend on transparent governance, realistic budgeting and the conversion of temporary public attention into durable sporting opportunities. The central challenge is therefore to ensure that an international sporting spectacle produces a meaningful public legacy.'
+      'India’s digital governance framework has undergone a structural transformation between 2023 and 2026, anchored by two legislative pillars: the Digital Personal Data Protection Act, 2023 (DPDPA) and the IT (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2026, both administered by MeitY.',
+      'The constitutional foundation traces to Justice K.S. Puttaswamy v. Union of India (2017), where a nine-judge bench held the Right to Privacy to be a fundamental right under Article 21, catalysing India’s decade-long journey toward a comprehensive data protection law. Parliament enacted the DPDPA on 11 August 2023, with rules finalised on 13 November 2025, introducing key concepts of Data Fiduciaries and Data Principals, with a maximum penalty of ₹250 crore for violations. Full compliance obligations activate by May 2027.',
+      'The IT Amendment Rules, notified on 10 February 2026, introduced mandatory AI-content watermarking, platform traceability obligations, and alignment with the Bharatiya Nyaya Sanhita, 2023, replacing IPC references. Safe harbour protection under Section 79 of the IT Act now depends strictly on compliance with these obligations.',
+      'India now stands alongside the EU’s GDPR and Brazil’s LGPD as a jurisdiction with a comprehensive, rights-based digital governance architecture.'
     ],
     qs: [
       {
-        q: 'What was the official numerical edition of the 2026 Commonwealth Games?',
+        q: 'Under the DPDPA 2023, which body is envisaged to adjudicate complaints relating to data protection violations?',
         o: [
-          'XXI Commonwealth Games',
-          'XXII Commonwealth Games',
-          'XXIII Commonwealth Games',
-          'XXIV Commonwealth Games'
+          'Telecom Disputes Settlement and Appellate Tribunal (TDSAT)',
+          'Data Protection Board of India',
+          'Competition Commission of India',
+          'Cyber Appellate Tribunal'
         ],
-        a: 2
+        a: 1
       },
       {
-        q: 'India finished at which position in the final medal standings at Glasgow 2026?',
-        o: ['Second', 'Third', 'Fourth', 'Fifth'],
-        a: 2
+        q: 'Under the IT Amendment Rules 2026, which category of content requires the fastest removal timeline?',
+        o: [
+          'Hate speech targeting religious communities',
+          'Deepfake pornography involving synthetic media',
+          'Sedition against the state',
+          'Defamation of public figures'
+        ],
+        a: 1
       },
       {
-        q: 'Which discipline contributed the highest number of gold medals to India’s Glasgow 2026 campaign?',
-        o: ['Athletics', 'Weightlifting', 'Judo', 'Boxing'],
+        q: 'When government uses AI chatbots on social media for citizen services, which principle must be ensured?',
+        o: [
+          'Explainable AI for transparency',
+          'Human review for critical decisions',
+          'Non-discrimination in responses',
+          'All are mandatory principles'
+        ],
         a: 3
       },
       {
-        q: 'Which of the following correctly gives the chronological evolution of the event’s official name?',
+        q: 'In Shreya Singhal v. Union of India (2015), what distinction did the Supreme Court make regarding online and offline speech?',
         o: [
-          'British Empire Games → British Empire and Commonwealth Games → British Commonwealth Games → Commonwealth Games',
-          'British Commonwealth Games → British Empire Games → Commonwealth Games → Commonwealth Nations Games',
-          'Empire Sports Festival → British Games → Commonwealth Games → Commonwealth Sport Games',
-          'British Empire Games → Commonwealth Games → British Commonwealth Games → Commonwealth Nations Games'
-        ],
-        a: 0
-      },
-      {
-        q: 'The 2026 programme was notably smaller than earlier editions. Which group consists entirely of sports omitted from Glasgow 2026 despite appearing at Birmingham 2022?',
-        o: [
-          'Badminton, hockey, squash and table tennis',
-          'Judo, athletics, swimming and cycling',
-          'Weightlifting, judo, gymnastics and bowls',
-          'Athletics, boxing, netball and swimming'
-        ],
-        a: 0
-      },
-      {
-        q: 'Why was India ranked above Scotland even though both finished with 13 gold medals and 39 medals overall?',
-        o: [
-          'India had participated in more sports',
-          'India had won more silver medals',
-          'India had fewer athletes',
-          'India had won the final medal event'
+          'Online speech deserves lesser protection',
+          'Online speech deserves equal protection as offline speech',
+          'Online speech requires different regulatory framework',
+          'Platform-mediated speech isn’t protected speech'
         ],
         a: 1
+      },
+      {
+        q: 'Which of the following are traditionally considered the five core pillars of e-governance?',
+        o: [
+          'Technology, Process, People, Resources, Leadership',
+          'Connectivity, Content, Capacity, Capital, Cyber Laws',
+          'Infrastructure, Services, Security, Standards, Support',
+          'Hardware, Software, Network, Database, Applications'
+        ],
+        a: 1
+      },
+      {
+        q: 'Consider the following statements about the Puttaswamy judgment:\n1. The judgment was unanimous — all nine judges agreed that privacy is a fundamental right.\n2. The Right to Privacy was held to be absolute and cannot be restricted under any circumstances.\n3. The judgment directly led to the enactment of the Digital Personal Data Protection Act, 2023.\nWhich of the statements given above are correct?',
+        o: ['1 and 2 only', '3 only', '1 and 3 only', '1, 2 and 3'],
+        a: 2
       }
     ]
   },
 
   /* ------------------------------ PASSAGE 5 ------------------------------ */
   {
-    title: 'Public Honours — Padma Awards 2026',
+    title: 'Jal Jeevan Mission 2.0',
     paras: [
-      'Public honours occupy an unusual position in a constitutional democracy. They recognise achievement, yet they must avoid recreating social hierarchies based on hereditary privilege or official favour. A credible honours system therefore depends not only on the distinction of its recipients but also on the transparency, diversity and integrity of the selection process.',
-      'The meaning of public service has also expanded over time. Contributions to national life may arise from scientific research, artistic practice, social reform, entrepreneurship, education, sport or the preservation of cultural traditions. Some forms of service attract immediate public attention, while others are performed for decades in remote communities with little institutional recognition. An inclusive awards system must be capable of identifying both kinds of contribution.',
-      'The nomination process is consequently important. Allowing institutions and members of the public to recommend candidates may widen the field beyond familiar personalities. Yet wider participation does not eliminate the need for careful scrutiny. Selection bodies must assess the duration, impact and ethical character of a nominee’s work while resisting temporary popularity, political pressure and regional imbalance.',
-      'Civilian honours also create constitutional questions. Recognition by the State may be legitimate, but it cannot become a permanent title attached to a person’s name in a manner inconsistent with civic equality. The value of an honour should arise from the service being recognised rather than from material privileges or social precedence.',
-      'Ultimately, national awards are a form of public storytelling. They communicate which kinds of achievement a society considers worthy of remembrance. When recipients represent varied professions, regions and life experiences, the awards can broaden the public understanding of nation-building. Their legitimacy, however, depends upon maintaining the distinction between honouring service and manufacturing status.'
+      'The Cabinet’s decision to extend the Jal Jeevan Mission with a substantially enhanced financial outlay reflects the government’s continued focus on rural drinking water security as a cornerstone of inclusive development. Initially launched to provide tap connections to every rural household, the programme has achieved significant coverage, transforming the lives of millions of women who previously spent hours daily fetching water. Studies by various research institutions have quantified its positive impact on health outcomes, women’s economic participation, and child mortality rates.',
+      'The restructured approach under JJM 2.0 emphasises not merely infrastructure creation but long-term service delivery, sustainability, and community ownership. The introduction of digital monitoring systems and unique identification for water supply schemes aims to improve transparency and accountability at the grassroots level. Annual community events are being promoted to foster collective responsibility towards maintenance and source sustainability.',
+      'However, challenges related to water quality, declining groundwater levels, and operation and maintenance of assets remain significant. Experts suggest that convergence with other rural development schemes and greater involvement of local self-government institutions will be crucial for long-term success. As India moves towards its 2047 vision, ensuring reliable and safe drinking water supply in rural areas represents both a developmental necessity and a constitutional obligation towards improving quality of life across the country.'
     ],
     qs: [
       {
-        q: 'Which distribution of Padma Awards for 2026 is correct?',
+        q: 'What is the name of the national digital framework launched under JJM 2.0?',
         o: [
-          '5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri',
-          '5 Padma Vibhushan, 15 Padma Bhushan and 111 Padma Shri',
-          '7 Padma Vibhushan, 13 Padma Bhushan and 111 Padma Shri',
-          '3 Padma Vibhushan, 15 Padma Bhushan and 113 Padma Shri'
+          'Digital Bharat',
+          'Sujalam Bharat',
+          'Har Ghar Jal App',
+          'Jal Shakti Portal'
         ],
-        a: 0
-      },
-      {
-        q: 'Which of the following was awarded the Padma Vibhushan posthumously in 2026 for contributions in the field of art?',
-        o: ['Piyush Pandey', 'Dharmendra Singh Deol', 'Shibu Soren', 'V. K. Malhotra'],
         a: 1
       },
       {
-        q: 'Which of the following pairs is incorrectly matched in relation to the Padma Bhushan 2026?',
+        q: 'Till which year has the Jal Jeevan Mission been extended by the Union Cabinet?',
         o: [
-          'Alka Yagnik — Art',
-          'Mammootty — Art',
-          'Uday Kotak — Trade and Industry',
-          'Vijay Amritraj — Public Affairs'
+          'December 2026',
+          'December 2028',
+          'December 2030',
+          'December 2025'
         ],
-        a: 3
-      },
-      {
-        q: 'Which pair of cricketers was included among the Padma Shri awardees for 2026?',
-        o: [
-          'Rohit Sharma and Harmanpreet Kaur',
-          'Virat Kohli and Smriti Mandhana',
-          'Rohit Sharma and Mithali Raj',
-          'Jasprit Bumrah and Harmanpreet Kaur'
-        ],
-        a: 0
-      },
-      {
-        q: 'Which of the following gives the correct descending order of India’s civilian awards?',
-        o: [
-          'Bharat Ratna → Padma Vibhushan → Padma Bhushan → Padma Shri',
-          'Padma Vibhushan → Bharat Ratna → Padma Bhushan → Padma Shri',
-          'Bharat Ratna → Padma Bhushan → Padma Vibhushan → Padma Shri',
-          'Padma Shri → Padma Bhushan → Padma Vibhushan → Bharat Ratna'
-        ],
-        a: 0
-      },
-      {
-        q: 'Which constitutional provision is most relevant to the restriction on using Padma Awards as prefixes or suffixes to recipients’ names?',
-        o: ['Article 14', 'Article 18', 'Article 21', 'Article 51A'],
         a: 1
+      },
+      {
+        q: 'Jal Jeevan Mission falls under which ministry?',
+        o: [
+          'Ministry of Rural Development',
+          'Ministry of Jal Shakti',
+          'Ministry of Health',
+          'Ministry of Environment'
+        ],
+        a: 1
+      },
+      {
+        q: 'JJM 2.0 targets certification of all Gram Panchayats as:',
+        o: [
+          'Swachh Gaon',
+          'Har Ghar Jal',
+          'Jal Samridh Gaon',
+          'Sujal Gram'
+        ],
+        a: 1
+      },
+      {
+        q: 'Which organization estimated that JJM has prevented 400,000 diarrheal deaths?',
+        o: [
+          'World Health Organization',
+          'UNICEF',
+          'NITI Aayog',
+          'World Bank'
+        ],
+        a: 0
       }
     ]
   }
